@@ -11,3 +11,5 @@ You will need to download isc-dhcp-server and hostapd with the following command
 `sudo chmod 755 /usr/sbin/hostapd`
 
 Have a nice day and extra hugs to you for looking here!
+
+Also note: you must use [Raspbian Wheezy](https://www.raspberrypi.org/downloads/raspbian/) for this to work.
