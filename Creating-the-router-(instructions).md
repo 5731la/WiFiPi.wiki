@@ -5,7 +5,7 @@ ssh into the pi (can't help you there!)
 
 Type the following code:
      
-     `sudo apt-get update
+     sudo apt-get update
 
      sudo apt-get install isc-dhcp-server
 
