@@ -1,0 +1,7 @@
+So by now you have gotten the wifi to the point of where it is usable, now... a story about Ipv6!
+
+Once upon a time when wireless internet was made they made Ipv4 (which is your common 192.168.88.68.) People got so happy that they used Millions of Ipv4 addresses until they were almost all gone (This is the present.) Then some mad genius (Better that gidoBOSSftw5731(somehow)) made Ipv6 that has Trillions of possibilities. This new found Ipv6 is the better version of poor Ipv4. The End.
+
+Now how to get it? Not that hard. First type `sudo apt-get install radvd` to install radvd. When this happens run `sudo service radvd start` to make the config file, it should complain about some Ipv6 not enabled crap. That is fine. Open /etc/radvd.conf and add my code (like delete everything then add mine.) The main difference is that mine runs Wlan0 not eth0. A few other things changed also. Now exit out of that and type `echo 1 > /proc/sys/net/ipv6/conf/all/forwarding` This enables Radvd to use Ipv6.
+Next go to /etc/init.d/radvd (you may need to make the file) and... paste in my code.
+Lastly go to /etc/rc.local and add `touch /etc/init.d/ &` to the end. DO NOT FORGET THE &! The & makes it so it doesnt take up the bootloaders piece of CPU. Lastly type `sudo update-rc.d radvd enable` and there you have it. type `sudo service radvd start` and it should load up no errors!
