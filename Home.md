@@ -12,7 +12,7 @@ You will need to download isc-dhcp-server and hostapd with the following command
 
 Have a nice day and extra hugs to you for looking here!
 
-Also note: you must use [Raspbian Wheezy](https://www.raspberrypi.org/downloads/raspbian/) for this to work.
+Also note: you must use [Raspbian Wheezy (Not avalible anymore, use Raspbian Jessie)](https://www.raspberrypi.org/downloads/raspbian/) for this to work.
 
 
 We are not at all affitiated with WiFiPi.net (yet.)
