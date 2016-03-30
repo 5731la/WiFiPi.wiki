@@ -1,5 +1,5 @@
 Welcome to the WiFiPi wiki!
-WiFiPi is a small software to use a raspberry pi as a wifi hotspot. Please note that this will require a ethernet cable to work properly. This GitHub is in version 1.0 and is always being updated, check up on things periodically for extra hugs being added! Ipv6 added in 1.0!
+WiFiPi is a small software to use a raspberry pi as a wifi hotspot. Please note that this will require a ethernet cable to work properly (ok, you could use 2 wifi dongles but that will be quite confusing and unreliable since linux makes all dongles the same ID.) This GitHub is in version 1.0 and is always being updated, check up on things periodically for extra hugs being added! Ipv6 added in 1.0!
 
 You will need to download isc-dhcp-server and hostapd with the following commands:
 `sudo apt-get update`
