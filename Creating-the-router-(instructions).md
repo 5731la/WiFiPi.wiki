@@ -7,7 +7,7 @@ Type the following code:
      
      sudo apt-get update
 
-     sudo apt-get install isc-dhcp-server
+     sudo apt-get install isc-dhcp-server hostapd 
 
      wget http://adafruit-download.s3.amazonaws.com/adafruit_hostapd_14128.zip
 
