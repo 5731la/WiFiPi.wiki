@@ -48,9 +48,9 @@ Now, lets test the AP to make sure we haven't failed yet. run ` sudo /usr/sbin/h
 
 Now we have to make it a daemon! Daemons run on boot, so let's say power goes out you don't need to ssh back in and turn it on. Type 
 
-  `sudo update-rc.d hostapd enable 
+  `sudo update-rc.d hostapd enable` 
   
-  sudo update-rc.d isc-dhcp-server enable`
+  `sudo update-rc.d isc-dhcp-server enable`
 
 Lastly run `sudo mv /usr/share/dbus-1/system-services/fi.epitest.hostap.WPASupplicant.service ~/`
 
