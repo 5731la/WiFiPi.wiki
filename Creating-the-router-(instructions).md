@@ -42,7 +42,6 @@ Now we can finally stop pasting stuff in and... get to NAT. NAT allows all data 
 
      sudo iptables -A FORWARD -i wlan0 -o eth0 -j ACCEPT
 
-Now run `sudo sh -c "iptables-save > /etc/iptables.ipv4.nat"` and add up iptables-restore < /etc/iptables.ipv4.nat to the end of /etc/network/interfaces (`sudo nano /etc/network/interfaces`)
 
 
 Now, lets test the AP to make sure we haven't failed yet. run ` sudo /usr/sbin/hostapd /etc/hostapd/hostapd.conf` and you can see if you see WTF WiFi in your available wifi list. Do ctrl-z because we arent done yet!
